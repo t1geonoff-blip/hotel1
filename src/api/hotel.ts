@@ -1,4 +1,4 @@
-const BASE_URL = 'http://server.vippo.ru/api'
+const BASE_URL = 'http://10.74.10.10/api'
 
 export interface RoomCategory {
   id: number
