@@ -1,36 +1,4 @@
-<!doctype html>
-<html lang="ru">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
-  <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  <title>Статейка</title>
-  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
-</head>
-<body>
-<div id="app">
-  <header class="bg-primary text-white">
-    <div class="container d-flex justify-content-between py-2">
-      <a href="index.html" class="navbar-brand text-white">
-        <strong>HOTEL</strong>
-      </a>
-      <nav class="nav nav-pills">
-        <a href="index.html" class="nav-link text-white">Главная</a>
-        <a href="login.html" class="nav-link text-white">Вход</a>
-        <a href="login.html" class="nav-link text-white">Выход</a>
-      </nav>
-      <form class="d-flex my-2">
-        <div class="input-group ">
-          <input class="form-control " type="search" placeholder="Поиск заявки по коду"
-                 aria-label="Search">
-          <div class="input-group-append">
-            <a href="booking.html" class="btn btn-outline-light" type="submit">Найти</a>
-          </div>
-        </div>
-      </form>
-    </div>
-  </header>
-
+<template>
   <div class="container my-2">
 
     <section class="py-5">
@@ -58,7 +26,7 @@
           <td>12.03.2022</td>
           <td>Двухместный номер</td>
           <td>
-            <a href="booking.html" class="btn btn-primary btn-sm">Редактировать</a>
+            <router-link to="/booking" class="btn btn-primary btn-sm">Редактировать</router-link>
           </td>
         </tr>
       </table>
@@ -67,7 +35,7 @@
     <section class="py-5">
       <div class="mb-4 d-flex justify-content-between align-items-center">
         <h2>Управление менеджерами</h2>
-        <a href="addManager.html" class="btn btn-sm btn-success">Добавить менеджера</a>
+        <router-link to="/add-manager" class="btn btn-sm btn-success">Добавить менеджера</router-link>
       </div>
       <table class="table">
         <tr>
@@ -83,9 +51,9 @@
           <td>Иванов Иван Иванович</td>
           <td>manager1</td>
           <td>working</td>
-          <td><img src="assets/images/reviews-user-photo.jpg" class="img-thumbnail" width="100px"  alt=""></td>
+          <td><img src="/assets/images/reviews-user-photo.jpg" class="img-thumbnail" width="100px"  alt=""></td>
           <td>
-            <a href="#" class="btn btn-danger btn-sm">Уволить</a>
+            <router-link to="/fire-manager" class="btn btn-danger btn-sm">Уволить</router-link>
           </td>
         </tr>
       </table>
@@ -94,7 +62,7 @@
     <section class="py-5">
       <div class="mb-4 d-flex justify-content-between align-items-center">
         <h2>Управление прайсами</h2>
-        <a href="addPrice.html" class="btn btn-sm btn-success">Добавить прайс</a>
+        <router-link to="/add-price" class="btn btn-sm btn-success">Добавить прайс</router-link>
       </div>
       <table class="table">
         <tr>
@@ -112,15 +80,13 @@
           <td>
             <form class="d-flex d-inline-flex">
               <input type="text" class="form-control" value="1000">
-              <a href="manage.html" class="btn btn-primary">
+              <router-link to="/manage" class="btn btn-primary">
                 Сохранить
-              </a>
+              </router-link>
             </form>
           </td>
         </tr>
       </table>
     </section>
   </div>
-</div>
-</body>
-</html>
+</template>
